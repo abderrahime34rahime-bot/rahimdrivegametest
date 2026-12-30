@@ -1,0 +1,6 @@
+{
+  "name": "خيّاط الطريق",
+  "description": "لعبة سياقة ثلاثية الأبعاد على الطريق السيار الجزائري — خيّط بين السيارات بسرعة عالية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
